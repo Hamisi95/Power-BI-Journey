@@ -47,6 +47,6 @@ Projects That I intent to do
 ## Let's Connect
 I will post everything I learn on LinkedIn too — follow along if you want!
 
-LinkedIn: []
+LinkedIn: [https://www.linkedin.com/in/hamisi-mahimbo/]
 
 Still learning. Just documenting the journey 
